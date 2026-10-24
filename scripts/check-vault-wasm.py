@@ -7,6 +7,8 @@ import os
 from pathlib import Path
 import subprocess
 
+import utils.transport
+import utils.session
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("wasm", type=Path)
 parser.add_argument("--max-bytes", type=int, default=65_536,
